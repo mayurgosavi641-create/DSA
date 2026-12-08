@@ -6,19 +6,18 @@ public:
         int leftmax=0;
         int rightmax=0;
         int water=0;
-        while(left<right){
-            if(height[left]<=height[right]){
-                leftmax=max(leftmax,height[left]);
-                water+=leftmax-height[left];
-              
-                left++;
-            }
-            else{
-                rightmax=max(rightmax,height[right]);
-                water+=rightmax-height[right];
-                right--;
-            }
+       while(left<right){
+        if(height[left]<=height[right]){
+            leftmax=max(leftmax,height[left]);
+            water+=leftmax-height[left];
+            left++;
         }
-        return water;
+        else{
+            rightmax=max(rightmax,height[right]);
+            water+=rightmax-height[right];
+            right--;
+        }
+       }
+       return water;
     }
 };
