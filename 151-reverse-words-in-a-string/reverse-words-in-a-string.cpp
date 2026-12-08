@@ -11,8 +11,10 @@ public:
             }
             reverse(word.begin(),word.end());
             if(word.length()>0){
-                ans+=' '+word;
+                ans+=" "+word;
             }
+        
+            
         }
         return ans.substr(1);
     }
