@@ -1,28 +1,28 @@
 class Solution {
 public:
  bool isAlphaNumeric(char ch){
-  if((tolower(ch)>='0' && tolower(ch)<='9') || (tolower(ch)>='a' && tolower(ch)<='z')){
+ if((tolower(ch)>='a' && tolower(ch)<='z' ) || (ch>='0' && ch<='9' )){
     return true;
-  }
-  return false;
+ }
+ return false;
  }
     bool isPalindrome(string s) {
-    int start=0;
-    int end=s.length()-1;
-    while(start<end){
-        if(!isAlphaNumeric(s[start])){
-            start++;
-            continue;
-        }
-        if(! isAlphaNumeric(s[end])){
-            end--;
-            continue;
-        }
-        if(tolower(s[start]) != tolower(s[end])){
-            return false;
-        }
-        start++,end--;
+  int start=0;
+  int end=s.length()-1;
+  while(start<end){
+    if(!isAlphaNumeric(s[start])){
+        start++;
+        continue;
     }
-    return true;
+    if(!isAlphaNumeric(s[end])){
+        end--;
+        continue;
+    }
+    if(tolower(s[start]) != tolower(s[end])){
+        return false;
+    }
+    start++,end--;
+  }
+  return true;
     }
 };
