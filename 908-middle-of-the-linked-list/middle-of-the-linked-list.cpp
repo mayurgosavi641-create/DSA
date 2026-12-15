@@ -11,12 +11,12 @@
 class Solution {
 public:
     ListNode* middleNode(ListNode* head) {
-     ListNode* slow=head;
-     ListNode* fast=head;
-     while(fast!=NULL && fast->next != NULL){//when the next element of the fast pointer is null then the slow pointer will automatically points the middle of the linked list
-        slow=slow->next;
-        fast=fast->next->next;
-     }
-     return slow;
+   ListNode* slow=head;
+   ListNode* fast=head;
+   while(fast!=NULL && fast->next !=NULL){
+    slow=slow->next;
+    fast=fast->next->next;
+   }
+   return slow;
     }
 };
