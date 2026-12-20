@@ -8,7 +8,7 @@ while(i>=0 && j>=0){
     if(A[i]>=B[j]){
         A[idx--]=A[i--];
     }
-    else {
+    else if(A[i]<B[j]){
         A[idx--]=B[j--];
     }
 }
